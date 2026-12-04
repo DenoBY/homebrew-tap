@@ -1,7 +1,7 @@
-# Drakkar Homebrew tap
+# Homebrew tap
 
-```sh
-brew install --cask denoby/tap/drakkar
-```
+| Cask | Install |
+|---|---|
+| [Drakkar](https://drakkar.run) | `brew install --cask denoby/tap/drakkar` |
 
-[Drakkar](https://drakkar.run) updates itself; `brew upgrade` is not needed.
+Apps here that update themselves don't need `brew upgrade`.
