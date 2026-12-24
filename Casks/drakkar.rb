@@ -1,6 +1,6 @@
 cask "drakkar" do
-  version "0.10.0"
-  sha256 "c98f73728a4989ab67eecd5d4a6c287ba5a8dd66f40786fd9979bdd22f33b960"
+  version "0.11.0"
+  sha256 "31eface4e9e6185909305ddbe7c93365d199c6a1c8458834f934a3264143fedd"
 
   url "https://dl.drakkar.run/Drakkar-#{version}.dmg"
   name "Drakkar"
